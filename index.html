@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Kemas Ahmad Riza Fuady</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f0f2f5;
+            color: #222;
+            padding: 24px;
+        }
+
+        .cv-page {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #fff;
+            border: 2px solid #1f4f8f;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+            padding: 18px 22px;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 20px;
+            letter-spacing: 1px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .top {
+            display: grid;
+            grid-template-columns: 1fr 140px;
+            gap: 14px;
+            margin-bottom: 14px;
+        }
+
+        .bio-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+
+        .bio-table td {
+            padding: 2px 0;
+            vertical-align: top;
+        }
+
+        .bio-table td:first-child {
+            width: 115px;
+            color: #333;
+        }
+
+        .photo-box {
+            border: 1px solid #999;
+            width: 120px;
+            height: 150px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: auto;
+            background: #f5f5f5;
+        }
+
+        .photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .section {
+            margin-top: 12px;
+        }
+
+        .section h2 {
+            font-size: 13px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #000;
+            padding-bottom: 3px;
+            margin-bottom: 8px;
+            letter-spacing: 0.4px;
+        }
+
+        .section ul {
+            margin-left: 18px;
+        }
+
+        .section li {
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .list-plain {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .list-plain li {
+            margin-bottom: 6px;
+        }
+
+        .year {
+            font-weight: bold;
+        }
+
+        @media print {
+            body {
+                background: #fff;
+                padding: 0;
+            }
+
+            .cv-page {
+                box-shadow: none;
+                border: 1px solid #1f4f8f;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .top {
+                grid-template-columns: 1fr;
+            }
+
+            .photo-box {
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-page">
+        <div class="title">CURRICULUM VITAE</div>
+
+        <div class="top">
+            <table class="bio-table">
+                <tr><td>Nama</td><td>: Kemas Ahmad Riza Fuady</td></tr>
+                <tr><td>Tempat, Tgl Lahir</td><td>: Semarang, 31 Juli 2008</td></tr>
+                <tr><td>Alamat</td><td>: Semarang, Jawa Tengah</td></tr>
+                <tr><td>No. HP</td><td>: +62 852 3408 4114</td></tr>
+                <tr><td>Email</td><td>: kemasriza04@gmail.com</td></tr>
+                <tr><td>LinkedIn</td><td>: linkedin.com/in/kemas-ahmad-riza-fuady-18515137a</td></tr>
+                <tr><td>Instagram</td><td>: instagram.com/k.masriza</td></tr>
+                <tr><td>Status</td><td>: Mahasiswa Sistem Informasi</td></tr>
+            </table>
+
+            <div class="photo-box">
+                <img src="images/123.jpeg" alt="Foto profil Kemas Ahmad Riza Fuady">
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Pendidikan</h2>
+            <ul>
+                <li><span class="year">2025 - 2029</span> | Sarjana Sistem Informasi, Universitas Brawijaya - Malang</li>
+                <li><span class="year">2022 - 2025</span> | SMA A Wahid Hasyim Tebuireng - Jombang (Peringkat 3 Lulusan Terbaik)</li>
+                <li><span class="year">2019 - 2022</span> | SMP A Wahid Hasyim Tebuireng - Jombang</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Formal / Non Formal</h2>
+            <ul class="list-plain">
+                <li>Seminar dan pelatihan dasar desain UI/UX.</li>
+                <li>Kegiatan organisasi sekolah pada divisi IT dan dokumentasi.</li>
+                <li>Belajar mandiri pemrograman (Python, Java) serta desain digital.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Kemampuan</h2>
+            <ul>
+                <li>Desain UI/UX dan desain grafis menggunakan Canva.</li>
+                <li>Pemrograman dasar: Python dan Java.</li>
+                <li>Bahasa: Indonesia (aktif), Inggris (menengah), Arab (dasar).</li>
+                <li>Editing foto/video dasar serta pengelolaan media sosial.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Pengalaman Kerja / Organisasi</h2>
+            <ul>
+                <li><span class="year">2024 - Sekarang</span> | Mahasiswa Sistem Informasi, Universitas Brawijaya.</li>
+                <li><span class="year">2022 - 2024</span> | Anggota Divisi IT MPK SMA A Wahid Hasyim Tebuireng (desain banner, dokumentasi, dan media sosial).</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
